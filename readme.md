@@ -1,140 +1,84 @@
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hi+There!+👋;+Myself+Harsh+Jha!;&center=true&size=30">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hi+There!+%F0%9F%91%8B;I'm+Harsh+Jha+%F0%9F%9A%80;Backend,+Full-Stack+%26+AI+Engineer;&center=true&size=28" alt="Typing SVG" />
   </a>
 </h1>
 
-<h1 align="center">
-  Let's Connect and have a Chat!💬
-</h1>
-
 <p align="center">
-<!-- <a href="https://">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166972883-f5f1d88c-0246-4374-88ac-ded0f2cf0699.png"/>
-</a> -->
-<a href="https://www.linkedin.com/in/harshjha02/">
-<!--   <img src="https://user-images.githubusercontent.com/46517096/166973395-19676cd8-f8ec-4abf-83ff-da8243505b82.png"/> -->
-</a>
-<!-- <a href="https://">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166973962-d05d145a-b6a0-4643-bd3d-5ac845679367.png"/>
-</a> -->
-<!-- <a href="https://">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166974096-7aeecad4-483e-4c85-983f-f4b37b3f794e.png"/>
-</a> -->
-<a href="https://twitter.com/rapid_killer_9">
-<!--   <img height="50" src="https://user-images.githubusercontent.com/46517096/166974271-91dfa250-d70b-4cb9-8707-f1bda1b708c3.png"/> -->
-</a>
-<a href="https://www.instagram.com/happy.harsh.01/">
-<!--   <img height="50" src="https://user-images.githubusercontent.com/46517096/166974368-9798f39f-1f46-499c-b14e-81f0a3f83a06.png"/> -->
-</a>
+  Building low-latency systems, developer tooling, AI agent workflows, and resilient full-stack applications.
 </p>
 
 <p align="center">
-<a href = "mailto:hjha0695@gmail.com">
-  <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-</a>
-<a href="https://discord.com/users/769595307595005952" target="_blank">
-  <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank">
-</a> 
-</p>
-
-<p align="center">
- <!-- <img src= "https://media.giphy.com/media/xBTSwCTFkgfcdTjHMz/giphy.gif"> -->
+  <a href="https://www.linkedin.com/in/harshjha02/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://twitter.com/rapid_killer_9" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+  </a>
+  <!-- <a href="https://www.instagram.com/happy.harsh.01/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a> -->
+  <a href="mailto:hjha0695@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://discord.com/users/769595307595005952" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
 </p>
 
 ---
 
-<h2> 👨🏻‍💻 &nbsp;A Little Bit About Me and My Interests</h2>
+## 👨‍💻 About Me
 
 ```yaml
 name: Harsh Jha
-located_in: Mumbai, India
-current_job: Full Stack Developer
-education:
-  [
-    "Self-Taught Developer",
-    "Bachelor's in Computer Engineering",
-  ]
-company: Remote/Freelancer
-
-fields_of_interests:
-  [
-    "Web Development",
-    "Cyber Security",
-    "Data Science",
-    "Machine Learning",
-    "DevOps",
-  ]
-technical_background:
-  [
-    "Apprentice - Software Engineer @google"      
-    "Intern - Cyber Security Trainee @vicit.co.za"
-  ]
-  
-currently_learning: ["Cyber Security", "Next.js", "Web 3.0", "DevOps"]
+focus: Backend, Full-Stack, Infrastructure & AI Engineering
+location: India (Bengaluru / Mumbai)
+experience:
+  - Software Engineer Apprentice @ Google (GenAI Toolbox & MCP Toolbox)
+  - Full Stack Developer - Cybersecurity Tools @ VIC IT Consulting
+education: B.E. in Computer Engineering (9.30 / 10.00 CGPA)
+interests:
+  - Distributed & Low-Latency Systems
+  - AI Agents & Tooling (MCP, GenAI SDK, LangGraph, ADK)
+  - Cloud Infrastructure, CI/CD & Application Security
 ```
 
-  
-<!-- <h2> 🚀 &nbsp;Some Tools I Have Used and Learned</h2>
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="python" width="45" height="45" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="javascript" width="45" height="45" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="45" height="45" />
-<!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original-wordmark.svg" alt="VueJS" width="45" height="45"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="bootstrap" width="45" height="45" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" alt="tailwind-css" width="45" height="45">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="45" height="45" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="45" height="45" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="45" height="45" />
-<!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="php" width="45" height="45"/> -->
-<!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain-wordmark.svg" alt="Laravel" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="flutter" width="45" height="45"/> 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="docker" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="kubernetes" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="linux" width="45" height="45"/>       
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="bash" width="45" height="45"/>
-<!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="figma" width="45" height="45"/>    
-</p> -->
+---
 
+## 🛠️ Tech Stack
 
----  
-<h2> 👨‍💻 &nbsp;GitHub Stats</h2>
+* **Languages:** TypeScript, JavaScript, Python, Go, C, C++
+* **Frontend:** React, Next.js, Vite, Zod
+* **Backend & APIs:** Node.js, Fastify, Express, FastAPI, REST APIs, BullMQ, Prisma, Pydantic, JWT, OAuth 2.0, TLS/mTLS, IAM
+* **Databases & Caching:** PostgreSQL, Redis, MongoDB, MySQL, Bigtable, Spanner, Valkey
+* **Cloud & DevOps:** Google Cloud Platform (GCP), AWS, Cloud Build, Docker, Terraform, GitHub Actions, Jenkins, Linux, CI/CD
+* **AI & Agents:** MCP (Model Context Protocol), Google GenAI SDK, LangChain, LangGraph, LlamaIndex, Genkit.JS, Google ADK
+* **Testing & Docs:** PyTest, Jest, Vitest, Playwright, Hugo, Technical Documentation
 
-<p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rapid-killer-9&theme=radical" alt="rapid-killer-9" />
-      <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rapid-killer-9&theme=radical&langs_count=8&layout=compact"/>
+---
+
+## 🚀 Highlighted Work & Milestones
+
+* **Google (Software Engineer Apprentice — GenAI & MCP Toolbox):** Shipped 30 merged PRs across server, Python, and JS SDKs; built end-to-end CI merge gates against live databases and AI frameworks; raised test coverage above 90% across packages; authored framework quickstarts and unified SDK documentation.
+* **VIC IT Consulting (Full Stack Developer):** Identified and remediated 15+ vulnerabilities via Python penetration testing and vulnerability assessments while maintaining 99.9% service availability, and automated releases with Docker and Jenkins.
+* **Redirex Engine:** Built a low-latency URL redirection service (~1 ms cache-hit redirects) using Fastify, PostgreSQL, Redis L1 caching, BullMQ workers, Base62-encoded IDs, and shared Zod validation schemas.
+* **Backend Systems:** Engineered a role-based blog backend (Express, Prisma, PostgreSQL) with SHA-256 refresh-token rotation and an async social graph API (FastAPI, Motor, MongoDB) with strict Pydantic validation.
+* **Community & Recognition:** Solved 500+ LeetCode problems, 3-Star on CodeChef (Pupil on Codeforces), won 4 national-level hackathons, published first-author research in IJISAE, created 150K+ view DSA video sessions on GeeksforGeeks, and led technical student communities reaching 1,000+ students.
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rapid-killer-9&theme=radical" alt="GitHub Streak" />
+  <!-- <img width="340" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rapid-killer-9&theme=radical&langs_count=8&layout=compact" alt="Top Languages" /> -->
 </p>
- 
- <!-- ![Snake animation](https://github.com/rapid-killer-9/rapid-killer-9/blob/output/github-contribution-grid-snake.svg)   -->
 
- <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rapid-killer-9/rapid-killer-9/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rapid-killler-9/rapid-killer-9/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/rapid-killler-9/rapid-killer-9/output/github-contribution-grid-snake.svg">
-</picture>
-
-<!--  _generated with [Platane/snk](https://github.com/Platane/snk)_  
-<h2 align="center">👨‍💻 Repositories 👨‍💻</h2>
-<br>
-<div width="100%" align="center">
-  <a align="right" href="https://github.com/rapid-killer-9/Stock_Trend_Prediction" title="Stock_Trend_Prediction"><img align="Center" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=rapid-killer-9&repo=Stock_Trend_Prediction&theme=react&border_color=61dafb&border_radius=10"></a>
-  <!-- <a align="left" href="https://github.com/KushalTanna24/Chat-Fresh" title="Chat & Fresh"><img align="right" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KushalTanna24&repo=Chat-Fresh&theme=react&border_color=61dafb&border_radius=10"></a>
-</div> 
-<br/><br/><br/><br/><br/><br/>
-<div width="100%" align="center">
-  <a align="left" href="https://github.com/KushalTanna24/Expense-Tracker" title="Expense Tracker"><img align="left" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KushalTanna24&repo=Expense-Tracker&theme=react&border_color=61dafb&border_radius=10"></a>
-  <a align="right" href="https://github.com/KushalTanna24/ToDoApp" title="Copy&Move Forgery Detection With DCT"><img align="right" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KushalTanna24&repo=ToDoApp&theme=react&border_color=61dafb&border_radius=10"></a>
-</div> 
-
-<br><br><br>
-
-<h4 align="center">
-  <a href="https://github.com/rapid-killer-9?tab=repositories" title="Show Repositories">🔎 Show More 🔍</a>
-</h4>-->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rapid-killer-9/rapid-killer-9/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rapid-killer-9/rapid-killer-9/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/rapid-killer-9/rapid-killer-9/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
